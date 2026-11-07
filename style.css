@@ -181,9 +181,9 @@ p { margin: 0 0 16px; }
 .footer { padding: 30px 0; border-top: 1px solid var(--line); color: var(--page-muted); font-size: 14px; }
 .footer-inner { display: flex; gap: 14px; justify-content: space-between; flex-wrap: wrap; }
 .footer a { margin-left: 16px; }
-.privacy-footer { justify-content: flex-start; }
-.privacy-footer a { margin-left: 0; }
-.privacy-footer span { margin-left: auto; }
+.footer nav { gap: 0; }
+.footer nav a { font: inherit; color: var(--link); padding: 0; text-decoration: underline; }
+.footer nav a:hover { color: var(--accent-pressed); }
 .pill { display: inline-block; background: var(--soft); color: var(--ink); font-size: 12px; font-weight: 700; border-radius: 999px; padding: 5px 11px; margin-bottom: 18px; }
 @media (max-width: 620px) {
   .topbar-inner { align-items: flex-start; padding: 16px 0; flex-direction: column; gap: 10px; }
@@ -191,7 +191,6 @@ p { margin: 0 0 16px; }
   .cards { grid-template-columns: 1fr; }
   .card, .legal section { padding: 22px; }
   .footer a { margin-left: 0; margin-right: 14px; }
-  .privacy-footer span { margin-left: 0; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
