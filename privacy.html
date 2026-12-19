@@ -3,11 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for Again O'Clock, a reminders app.">
-  <title>Privacy Policy | Again O'Clock</title>
+  <meta name="description" content="Read how Again O’Clock stores reminders on your device and handles optional dictation, diagnostics, subscription data, backups, and privacy requests.">
+  <title>Privacy Policy | Again O’Clock</title>
   <link rel="canonical" href="https://againoclock.mellowspark.app/privacy.html">
   <link rel="icon" href="assets/branding/logo-app.png" type="image/png">
   <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Again O’Clock">
+  <meta property="og:title" content="Privacy Policy | Again O’Clock">
+  <meta property="og:description" content="Read how Again O’Clock stores reminders on your device and handles optional dictation, diagnostics, subscription data, backups, and privacy requests.">
+  <meta property="og:url" content="https://againoclock.mellowspark.app/privacy.html">
+  <meta property="og:image" content="https://againoclock.mellowspark.app/assets/branding/logo-app.png">
+  <meta property="og:image:alt" content="Again O’Clock app icon">
+  <meta name="twitter:card" content="summary">
 </head>
 <body>
   <header class="topbar">
@@ -17,13 +25,14 @@
       <a href="index.html">Home</a>
       <a href="support.html">Support</a>
       <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
       </nav>
     </div>
   </header>
   <main class="wrap privacy-main">
     <h1>Privacy Policy</h1>
-    <p class="privacy-date">Last updated: 29 November 2026</p>
-    <p>Again O'Clock is a reminders app designed to help you organize your day. This policy explains what stays on your device, which services may process limited information, and the privacy choices available to you.</p>
+    <p class="privacy-date">Effective date: December 19, 2026</p>
+    <p>This policy covers Again O’Clock on iOS and Android and explains what stays on your device, which services may process limited information, and the privacy choices available to you.</p>
 
     <h2>1. Who is responsible</h2>
     <p>Again O'Clock is developed and published under the name <strong>MellowSpark Apps</strong>, operated by <strong>Ana Monteiro</strong>, an independent developer based in Portugal. Ana Monteiro is the data controller for the limited personal data processing described in this policy. For privacy questions or requests, email <a href="mailto:mellowspark.apps@gmail.com">mellowspark.apps@gmail.com</a>.</p>
@@ -31,35 +40,46 @@
     <h2>2. Your reminders stay on your device</h2>
     <p>Reminder titles, notes, schedules, completion history and app preferences are stored locally on your device. Again O'Clock does not require an account and does not upload or synchronize your reminders to our servers. Notifications are scheduled locally through your device's operating system.</p>
 
+    <p>To limit the data we handle, the app stores reminders on your device and works without a user account. It sanitizes diagnostic reports before sending them. Our Sentry settings filter out user and location fields and prevent the connecting IP address from being stored with the event.</p>
+
     <h2>3. Optional voice input</h2>
-    <p>If you choose voice input, the app requests microphone and speech-recognition permissions. Recognition is provided by the device's operating system and may involve online processing by its speech-recognition provider. Again O'Clock does not keep audio recordings or receive them on its own servers. Text inserted into a reminder is stored locally when you save that reminder. You can disable voice permissions in your device settings and use manual input instead.</p>
+    <p>If you choose dictation, the app uses Apple’s speech recognition service on iOS. On Android, it uses the speech recognition service configured on your device, which may be provided by Google or another provider. Speech recognition may require an internet connection and the provider may process your audio online. The provider’s privacy terms govern its handling of audio. Again O'Clock does not keep audio recordings or receive them on its own servers. Text inserted into a reminder is stored locally when you save it. You can type instead and manage voice permissions in your device settings. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for their practices.</p>
 
     <h2>4. Errors and diagnostics</h2>
-    <p>We use <a href="https://sentry.io/privacy/" target="_blank" rel="noopener noreferrer">Sentry</a> to understand crashes and technical errors. Reports may include the error type, technical stack trace, app version and limited device or operating-system information. We configure Sentry to minimize these reports and filter out user and location fields. We do not intentionally send reminder text, dictated text, audio recordings, names, email addresses or advertising identifiers in error reports. The provider can still receive network information, such as the IP address used to connect.</p>
+    <p>We use <a href="https://sentry.io/privacy/" target="_blank" rel="noopener noreferrer">Sentry</a> to understand crashes and technical errors. The app sanitizes reports before sending them. We configure Sentry reporting to minimize the data sent and filter out user and location fields. Reports may include the error type, technical stack trace, app version and limited device or operating-system information. We do not intentionally send reminder text, dictated text, audio recordings, names, email addresses or advertising identifiers in error reports. Our Sentry project has the Prevent Storing of IP Addresses setting enabled. Sentry may receive the connecting IP address as part of the network request. The setting prevents Sentry from storing it with the event.</p>
     <p>The app also keeps a separate technical diagnostics log on your device; it is not uploaded automatically. You may choose to export a diagnostics file from Settings and share it. This file contains technical metadata rather than reminder content or audio.</p>
 
     <h2>5. Purchases and subscriptions</h2>
-    <p>Premium subscriptions are handled by Apple through the App Store. We do not receive your full payment card details. The app uses purchase and subscription status to unlock Premium features. You can manage or cancel your subscription in your Apple Account settings. Apple's own privacy terms apply to its payment services.</p>
-    <p>Apple sends App Store Server Notifications to RevenueCat so we can monitor subscription activity, including purchases, renewals, cancellations, expirations and refunds. These notifications can include the subscription product identifier, transaction and original transaction identifiers, purchase and expiration dates, and renewal status. RevenueCat may assign its own identifier to associate events with a subscription. The app uses Apple to check Premium access. It does not include the RevenueCat SDK, contact RevenueCat directly or rely on RevenueCat to grant access.</p>
+    <p>The app uses Expo IAP to make purchases and check Premium access through the device’s native store billing. Apple handles billing through the App Store on iOS. Google handles billing for purchases offered through Google Play Billing on Android. The purchasing store handles payment information under its own privacy terms. We do not receive your full payment card details.</p>
+    <p>We use RevenueCat to monitor subscription activity through server-to-server notifications. The App Store sends these notifications for iOS subscriptions. Google Play can send notifications for Android subscriptions when its connection to RevenueCat is active. Depending on the store and event, subscription records may include product and purchase identifiers, relevant dates and subscription status, such as renewal, cancellation, expiration or refund. RevenueCat may assign its own identifier to associate events with a subscription. The app does not embed the RevenueCat SDK, contact RevenueCat directly or use RevenueCat to grant Premium access.</p>
 
     <h2>6. Backups and exports</h2>
     <p>Premium users can export and import reminders, settings and completion history using Complete or Compact backups. <strong>Backup files are not encrypted by the app.</strong> You decide where to save or share them. Copies outside the app remain subject to the storage or sharing service you choose.</p>
+    <p>On iOS, Apple’s device backup tools, such as iCloud Backup or a computer backup, may include app data. On Android, system backups or device-to-device transfers may include app data. What gets copied depends on your device, backup settings and the operating system’s rules. These copies are managed separately from the app’s local storage and from files you export or share. Removing local data in the app does not remove copies kept in a device backup or by a recipient.</p>
 
     <h2>7. Support</h2>
     <p>If you contact us by email, we receive your email address and the information you include so we can answer and resolve your request. Please avoid sending sensitive information or reminder contents unless necessary. We retain support correspondence for as long as reasonably needed to resolve requests and related follow-ups, periodically review it and delete messages no longer needed, unless the law requires longer retention.</p>
 
     <h2>8. Why we process information</h2>
-    <p>We do not collect or store your reminders on our servers. We use the information you provide when you contact support to respond to your request, and technical error reports sent through Sentry to improve the app's reliability and security. The app uses purchase and subscription status to provide Premium features, and we use the subscription records Apple sends to RevenueCat to monitor subscription activity. Certain information may be processed where required by law. Voice input is optional and uses your device's speech-recognition services; you can withdraw microphone and speech-recognition permissions in your device settings.</p>
+    <p>Where the GDPR applies and we act as controller, we rely on the following legal bases.</p>
+    <ul>
+      <li><strong>Contract (Article 6(1)(b)).</strong> We use purchase and subscription status to verify eligibility and provide Premium features. We also use information you provide when contacting support where necessary to fulfill our agreement with you or take steps you request before entering it.</li>
+      <li><strong>Legitimate interests (Article 6(1)(f)).</strong> We use sanitized error reports to diagnose problems and protect the app’s reliability and security. We use store subscription events received by RevenueCat to monitor subscription activity and address discrepancies, and handle general support enquiries in our interest in responding to users.</li>
+      <li><strong>Legal obligations (Article 6(1)(c)).</strong> We process personal data where necessary to comply with applicable legal obligations.</li>
+    </ul>
+    <p>Purchase and subscription status is needed to verify Premium access. Sending a support email is optional, but we need a reply address and enough information about the issue to help. Dictation is optional. You start it by choosing voice input, and you can revoke microphone and speech recognition permissions in your device settings and continue typing instead.</p>
+    <p>The role of Apple or the configured Android speech recognition provider depends on the service used. Where the provider acts as a separate controller, consult its privacy notice for its legal basis. Device permissions control access to speech recognition. They do not by themselves establish consent under Article 6(1)(a) of the GDPR.</p>
+    <p>To the extent we are responsible for processing technical website access data to deliver the site and protect it from abuse, our legal basis is our legitimate interest in operating a secure, accessible website (Article 6(1)(f)). Where GitHub processes access data as a separate controller, its privacy notice explains its purposes and legal bases.</p>
 
     <h2>9. Service providers, storage and retention</h2>
-    <p>We do not sell personal data or use it for advertising. We use Sentry for crash reporting, Apple for App Store purchases and device services, RevenueCat for subscription monitoring, and Google for support email. This website is hosted using <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Pages</a>; GitHub may process technical access information, including IP addresses, to deliver and secure the site. We do not add our own website analytics or advertising trackers.</p>
-    <p>Our Sentry organization is configured for European Union event storage. Under our current Developer plan, error events are generally retained for up to <strong>30 days</strong>. Sentry operates under a <a href="https://sentry.io/legal/dpa/" target="_blank" rel="noopener noreferrer">Data Processing Addendum</a>. Some service-provider processing or access may occur outside the European Economic Area. Where applicable, contractual and legal transfer safeguards, including the EU-US Data Privacy Framework or Standard Contractual Clauses, are used. For details, see Sentry's <a href="https://sentry.io/legal/subprocessors/" target="_blank" rel="noopener noreferrer">subprocessors</a> and the relevant providers' privacy notices, or contact us.</p>
+    <p>We do not sell personal data or use it for advertising. We use Sentry for crash reporting, Apple for App Store purchases and device services, Google for support email and Google Play Billing where offered, and RevenueCat for the store subscription monitoring described in Section 5. This website is hosted using <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Pages</a>; GitHub may process technical access information, including IP addresses, to deliver and secure the site. We do not add our own website analytics or advertising trackers.</p>
+    <p>Our Sentry organization is configured for European Union event storage. Under our current Developer plan, error events are generally retained for up to <strong>30 days</strong>, separately from the local diagnostics log. Sentry operates under a <a href="https://sentry.io/legal/dpa/" target="_blank" rel="noopener noreferrer">Data Processing Addendum</a>. Some service-provider processing or access may occur outside the European Economic Area. Where applicable, contractual and legal transfer safeguards, including the EU-US Data Privacy Framework or Standard Contractual Clauses, are used. For details, see Sentry's <a href="https://sentry.io/legal/subprocessors/" target="_blank" rel="noopener noreferrer">subprocessors</a> and the relevant providers' privacy notices, or contact us.</p>
     <p>RevenueCat processes subscription records on our behalf. Its published <a href="https://www.revenuecat.com/dpa" target="_blank" rel="noopener noreferrer">Data Processing Addendum</a> describes limits on access, confidentiality obligations, safeguards for subprocessors and Standard Contractual Clauses for applicable international transfers. RevenueCat's <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a> describes its retention practices. Retention during service use follows RevenueCat's retention policy and the applicable agreement. The addendum sets out procedures for returning or deleting data after the agreement ends, including backup deletion and exceptions for legally required retention.</p>
-    <p>Reminders and settings remain on your device until you remove them or uninstall the app, subject to device backups and exports. The local diagnostics log is limited to 5,000 entries; entries older than seven days are removed when the log is loaded or maintained. Exported diagnostics may remain in the app's cache until the operating system removes them or the app is deleted. Files saved or shared elsewhere are managed by you or the recipient.</p>
+    <p>Reminders and settings remain on your device until you remove them or uninstall the app. The local diagnostics log is limited to 5,000 events. Events older than seven days are removed when the log is loaded or maintained. Exported diagnostics may remain in the app's cache until the operating system removes them or the app is deleted. Files saved or shared elsewhere are managed by you or the recipient. System backups follow your device or backup provider’s retention settings. App stores retain transaction records under their own policies and legal obligations.</p>
 
     <h2>10. Your choices and rights</h2>
-    <p>Most of your information stays on your device. You can view, edit and delete reminders in the app and manage notification, microphone and speech-recognition permissions in your device settings. Deleting the app removes its local data from that device, subject to operating-system backups or files you exported. We cannot access reminders stored only on your device.</p>
-    <p>If you contact us for support or have questions about information handled through our services, you can use the email address provided in Section 1. Where applicable under data protection law, you can request access, correction, deletion, restriction or portability of personal data we hold or process, and object to processing based on legitimate interests. You may also lodge a complaint with a data protection authority, including Portugal's <a href="https://www.cnpd.pt/" target="_blank" rel="noopener noreferrer">CNPD</a>.</p>
+    <p>You can view, edit and delete reminders in the app and delete their completion history. Manage notification, microphone and speech permissions in your device settings. Again O'Clock has no user accounts or proprietary backend, so we cannot remotely delete app data on your device, system backups or files you shared.</p>
+    <p>The email address in Section 1 is our privacy contact. You can email us to exercise applicable privacy rights over personal data we hold or process, including access, correction, erasure, restriction, portability and objection to processing based on legitimate interests. To remove reminders or their completion history from your device, use the controls in the app. A privacy rights request by email cannot remotely delete those local records, system backups or copies you exported or shared. Where we rely on consent, you can withdraw it at any time without affecting processing that took place before withdrawal. We can remove support correspondence we control, subject to applicable retention requirements. We assess requests about records handled by our service providers separately. Contact the purchasing store about records it controls. You may also lodge a complaint with a data protection authority, including Portugal's <a href="https://www.cnpd.pt/" target="_blank" rel="noopener noreferrer">CNPD</a>.</p>
 
     <h2>11. Children</h2>
     <p>Again O'Clock is not specifically directed at children. We do not collect children's reminder contents on our servers.</p>
@@ -74,6 +94,7 @@
           <a href="index.html">Home</a>
           <a href="support.html">Support</a>
           <a href="privacy.html" aria-current="page">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
         </nav>
       </div>
     </footer>
