@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width,initial-scale=1" name="viewport"/>
-    <meta content="Again O’Clock is an iPhone app for recurring and one-time reminders. Create reminders by voice or text, set alerts, and track completed tasks." name="description"/>
-    <title>Again O’Clock | Recurring Reminders for iPhone</title>
+    <meta content="Again O’Clock is an app for recurring and one-time reminders. Create reminders by voice or text, set alerts, and track completed tasks." name="description"/>
+    <title>Again O’Clock | Recurring and One-Time Reminders</title>
     <link href="https://againoclock.mellowspark.app/" rel="canonical"/>
     <link href="assets/branding/logo-app.png" rel="icon" type="image/png"/>
     <link href="style.css" rel="stylesheet"/>
     <meta property="og:type" content="website"/>
     <meta property="og:site_name" content="Again O’Clock"/>
-    <meta property="og:title" content="Again O’Clock | Recurring Reminders for iPhone"/>
-    <meta property="og:description" content="Again O’Clock is an iPhone app for recurring and one-time reminders. Create reminders by voice or text, set alerts, and track completed tasks."/>
+    <meta property="og:title" content="Again O’Clock | Recurring and One-Time Reminders"/>
+    <meta property="og:description" content="Again O’Clock is an app for recurring and one-time reminders. Create reminders by voice or text, set alerts, and track completed tasks."/>
     <meta property="og:url" content="https://againoclock.mellowspark.app/"/>
     <meta property="og:image" content="https://againoclock.mellowspark.app/assets/branding/logo-app.png"/>
     <meta property="og:image:alt" content="Again O’Clock app icon"/>
@@ -24,7 +24,7 @@
         "name": "Again O’Clock",
         "url": "https://againoclock.mellowspark.app/",
         "image": "https://againoclock.mellowspark.app/assets/branding/logo-app.png",
-        "description": "Again O’Clock is an iPhone app for recurring and one-time reminders. Create reminders by voice or text, set alerts, and track completed tasks.",
+        "description": "Again O’Clock is an app for recurring and one-time reminders. Create reminders by voice or text, set alerts, and track completed tasks.",
         "applicationCategory": "ProductivityApplication",
         "operatingSystem": "iOS",
         "downloadUrl": "https://apps.apple.com/app/id6806573236",
@@ -32,7 +32,7 @@
       }
     </script>
   </head>
-  <body>
+  <body data-android-available="false">
     <header class="topbar">
       <div class="wrap topbar-inner">
         <a class="brand" href="index.html"><span class="brand-symbol"><img alt="" onerror="this.hidden=true" src="assets/branding/logo-app.png"/><span aria-hidden="true" class="fallback">↻</span></span><span>Again O’Clock</span></a>
@@ -48,12 +48,18 @@
       <div class="hero">
         <p class="eyebrow">Your reminders, simplified</p>
         <h1>Remember what matters.<br/>Skip the clutter.</h1>
-        <p class="lead">Again O’Clock is an iPhone app for recurring and one-time reminders. Create reminders by voice or text, set alerts, and track completed tasks.</p>
+        <p class="lead">Again O’Clock is an app for recurring and one-time reminders. Create reminders by voice or text, set alerts, and track completed tasks.</p>
+        <p class="small" id="store-availability">Available on iOS. Android is coming soon.</p>
         <p class="small">Available in English, Portuguese, Spanish, French, German, and Italian.</p>
         <div class="store-badges">
           <a class="app-store-badge" href="https://apps.apple.com/app/id6806573236">
             <img src="assets/branding/download-on-the-app-store.svg" width="132" height="44" alt="Download Again O’Clock on the App Store"/>
           </a>
+          <template id="google-play-badge">
+            <a class="google-play-badge" href="https://play.google.com/store/apps/details?id=com.againoclock.app">
+              <img src="assets/branding/get-it-on-google-play.png" width="646" height="250" alt="Get Again O’Clock on Google Play"/>
+            </a>
+          </template>
         </div>
       </div>
       <div class="cards">
@@ -93,9 +99,16 @@
           <a href="privacy.html">Privacy Policy</a>
           <a href="terms.html">Terms of Use</a>
         </nav>
-        <span class="store-attribution">Apple, the Apple logo, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</span>
+        <span class="store-attribution">Apple, the Apple logo, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions. Android, Google Play, and the Google Play logo are trademarks of Google LLC.</span>
       </div>
     </footer>
+    <script>
+      if (document.body.dataset.androidAvailable === 'true') {
+        const badge = document.getElementById('google-play-badge');
+        badge.replaceWith(badge.content);
+        document.getElementById('store-availability').textContent = 'Available on iOS and Android.';
+      }
+    </script>
     <script src="footer.js"></script>
   </body>
 </html>
